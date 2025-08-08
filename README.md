@@ -1,61 +1,138 @@
 # SAFENET
-Major Components
-a) User Management Module
-Registration & Login: Secure authentication (OAuth2, Biometrics-supported)
+SafeNet: Key Features
 
-Account Linking: Parent-child linkage, device association
+User Management
 
-b) Profile & Settings Module
-Child Profiles: Personal data, permissions, content and time restrictions
 
-c) Location & Geofencing Module
-Real-Time GPS Tracking: Google Maps SDK integration
 
-Geofence Alerts: Background geofence service, instant parent notifications
 
-d) Device Control Module
-Remote Lock/Unlock: Device Policy Manager, ADB interface
 
-App Installation Approval: Package Manager API, Play Store API
+Secure Authentication: OAuth2 and biometric login for enhanced security.
 
-e) Monitoring & Reporting
-Screen Time Tracking: UsageStatsManager, summarized in reports
 
-Safe Browsing History: Accessibility & VPNService, DNS filtering for safe search
 
-Notifications: Activity, geofence, and alert push notifications
+Account Linking: Seamless parent-child account and device association.
 
-f) AI Security & Alerts
-Anomaly Detection: On-device ML model to spot unusual behavior (TensorFlow Lite)
+Profile & Settings
 
-AI-Powered Threat Alerts: Real-time risk scoring and context-aware suggestions
 
-g) Encrypted Communication Module
-Parent-Child Messaging: End-to-end encryption (AES-256, RSA)
 
-Alert Broadcasts: Secure channel for emergency communication
 
-3.  Next-Generation Features
-Real-time Device Vulnerability Scanning: AI detects outdated software, risky apps.
 
-Social Media Sentiment & Threat Analysis: Detects online bullying/cyberthreats using AI.
+Child Profiles: Customizable personal data, permissions, and content/time restrictions.
 
-Tamper Detection: Notifies parents if the child tries to uninstall/disable SafeNet.
+Location & Geofencing
 
-Location Spoofing Detection: Machine learning to prevent fake GPS apps.
 
-Encrypted Cloud Backup for Logs & Settings: Resilient and private storage of reports/settings.
 
-4. Technology & Library 
-Kotlin (Android Studio w/ Jetpack Compose for UI)
 
-Firebase (Authentication, Firestore for real-time storage, Cloud Messaging for notifications)
 
-Google Play Services (Location)
+Real-Time GPS Tracking: Integrated with Google Maps SDK for precise location monitoring.
 
-ML Kit / TensorFlow Lite (AI analysis)
 
-Protobuf/JSON (Network models)
 
-SQLCipher or Room (Encrypted local DB)
+Geofence Alerts: Instant notifications via background geofence services.
 
+Device Control
+
+
+
+
+
+Remote Lock/Unlock: Managed via Device Policy Manager and ADB interface.
+
+
+
+App Installation Approval: Controlled through Package Manager and Play Store APIs.
+
+Monitoring & Reporting
+
+
+
+
+
+Screen Time Tracking: UsageStatsManager for detailed, summarized reports.
+
+
+
+Safe Browsing: Accessibility and VPNService with DNS filtering for secure browsing.
+
+
+
+Notifications: Real-time updates for activities, geofences, and alerts.
+
+AI Security & Alerts
+
+
+
+
+
+Anomaly Detection: On-device TensorFlow Lite ML model for unusual behavior detection.
+
+
+
+Threat Alerts: AI-driven real-time risk scoring and contextual suggestions.
+
+Encrypted Communication
+
+
+
+
+
+Parent-Child Messaging: AES-256 and RSA for end-to-end encrypted communication.
+
+
+
+Alert Broadcasts: Secure emergency communication channels.
+
+Next-Generation Features
+
+
+
+
+
+Vulnerability Scanning: AI-powered detection of outdated software and risky apps.
+
+
+
+Social Media Analysis: AI-driven monitoring for bullying and cyberthreats.
+
+
+
+Tamper Detection: Alerts for attempts to uninstall or disable SafeNet.
+
+
+
+Location Spoofing Detection: ML-based prevention of fake GPS usage.
+
+
+
+Encrypted Cloud Backup: Secure storage for logs and settings.
+
+Technology Stack
+
+
+
+
+
+Kotlin with Jetpack Compose: Modern Android UI development.
+
+
+
+Firebase: Authentication, Firestore, and Cloud Messaging for real-time functionality.
+
+
+
+Google Play Services: Location tracking and geofencing.
+
+
+
+ML Kit / TensorFlow Lite: On-device AI for anomaly and threat detection.
+
+
+
+Protobuf/JSON: Efficient network data models.
+
+
+
+SQLCipher/Room: Secure local database storage.
